@@ -428,8 +428,10 @@ def add_one_smoothing(n_matrix):
     """Apply Laplace (+1) smoothing to a (V, V) bigram count matrix."""
     return np.asarray(n_matrix) + 1
 
-# Step 49 - row_sums_of_counts (not yet solved)
-# TODO: implement
+# Step 49 - row_sums_of_counts
+def row_sums_of_counts(n_matrix):
+    """Compute per-row sums of a (V, V) matrix with shape (V, 1) for broadcasting."""
+    return sum_keepdims(n_matrix, axis=1)
 
 # Step 50 - normalize_counts_to_probs (not yet solved)
 # TODO: implement
