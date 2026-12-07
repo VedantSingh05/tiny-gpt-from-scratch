@@ -463,8 +463,10 @@ def generate_sequence(p_matrix, start_id, length, rng):
 
   return seq
 
-# Step 53 - decode_generated_sequence (not yet solved)
-# TODO: implement
+# Step 53 - decode_generated_sequence
+def decode_generated_sequence(token_ids, itos):
+  """Convert a sequence of token IDs back into a string using the `itos` mapping."""
+  return "".join(itos[int(tid)] for tid in token_ids)
 
 # Step 54 - log_prob_of_pair (not yet solved)
 # TODO: implement
